@@ -1,0 +1,46 @@
+# ===============================
+# Backend (Node.js)
+# ===============================
+backend/node_modules/
+backend/.env
+backend/*.log
+
+# ===============================
+# Frontend (Vite / React)
+# ===============================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ===============================
+# Database (SQLite - auto generated)
+# ===============================
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# ===============================
+# Uploads / generated assets
+# ===============================
+uploads/
+backend/uploads/
+frontend/public/uploads/
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+
+# ===============================
+# OS / Editor files
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Optional / Coverage
+# ===============================
+coverage/
